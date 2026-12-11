@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["62LWC427FF.com.deepbanerjee.kharcha"],
+        "components": [
+          { "/": "/kharcha-app/r/*", "comment": "Payment reminders sent from Kharcha" }
+        ]
+      }
+    ]
+  }
+}
